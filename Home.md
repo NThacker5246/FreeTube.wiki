@@ -26,7 +26,25 @@ And now you're good to go!
 
 ### Login
 
+Login process is similar to registration except it uses existing account to get you inside of FreeTube
+
+Please ensure that you are not inside of account
+
+> To login into account please navigate to header and find "profile" button
+
+![image](https://github.com/user-attachments/assets/9b2ddc15-cd8a-46f8-984a-723adb223a44)
+
+> Fill empties with your credentials
+
+![image](https://github.com/user-attachments/assets/219a8170-0f9c-4fad-a81b-46fddccc79db)
+
+Now you're inside of your account
+
+**If you forget your password** please contact at [alogicalstd@gmail.com](mailto:alogicalstd@gmail.com) for recovery code
+
 ### Profile Customization
+
+
 
 ### Video Upload
 
